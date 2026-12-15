@@ -17,6 +17,7 @@ jobs:
           - ubuntu-22.04
         name:
           - rar-bin
+          - rar-bin@7.23
 
     name: ${{ matrix.host }} ${{ matrix.name }}
 
